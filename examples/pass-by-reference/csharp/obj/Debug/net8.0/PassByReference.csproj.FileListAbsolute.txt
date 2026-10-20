@@ -1,0 +1,15 @@
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\bin\Debug\net8.0\PassByReference.exe
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\bin\Debug\net8.0\PassByReference.deps.json
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\bin\Debug\net8.0\PassByReference.runtimeconfig.json
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\bin\Debug\net8.0\PassByReference.dll
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\bin\Debug\net8.0\PassByReference.pdb
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\obj\Debug\net8.0\PassByReference.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\obj\Debug\net8.0\PassByReference.AssemblyInfoInputs.cache
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\obj\Debug\net8.0\PassByReference.AssemblyInfo.cs
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\obj\Debug\net8.0\PassByReference.csproj.CoreCompileInputs.cache
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\obj\Debug\net8.0\PassByReference.sourcelink.json
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\obj\Debug\net8.0\PassByReference.dll
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\obj\Debug\net8.0\refint\PassByReference.dll
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\obj\Debug\net8.0\PassByReference.pdb
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\obj\Debug\net8.0\PassByReference.genruntimeconfig.cache
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\pass-by-reference\csharp\obj\Debug\net8.0\ref\PassByReference.dll
