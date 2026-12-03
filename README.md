@@ -1,5 +1,5 @@
 # OOP-Graduate-Paper-Code-Repo
-Repository for a Graduate Research Paper comparing Java and C# when it comes to object oriented work.
+Repository for our code examples showing the key differences between java and C#.
 
 ## Pass-by-reference and object mutation
 
@@ -53,3 +53,6 @@ java -cp .\examples\numeric-differences\java\out Main
 ```
 
 Both examples show `0.30000000000000004` for the `double` sum and `0.3` for decimal arithmetic. The tax calculation rounds `1.005` to `1.01`. C# stores the RGB channel value `200` directly in `byte`; Java's signed `byte` prints `-56`, then converts back to unsigned `200`.
+
+## Chess code
+This is the chess code converted from our final project into C#/Unity. We have tested this ourselves, but don't recommend running it (not intented to be run on here, need the unity system).
