@@ -1,0 +1,15 @@
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\bin\Debug\net8.0\NumericDifferences.exe
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\bin\Debug\net8.0\NumericDifferences.deps.json
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\bin\Debug\net8.0\NumericDifferences.runtimeconfig.json
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\bin\Debug\net8.0\NumericDifferences.dll
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\bin\Debug\net8.0\NumericDifferences.pdb
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\obj\Debug\net8.0\NumericDifferences.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\obj\Debug\net8.0\NumericDifferences.AssemblyInfoInputs.cache
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\obj\Debug\net8.0\NumericDifferences.AssemblyInfo.cs
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\obj\Debug\net8.0\NumericDifferences.csproj.CoreCompileInputs.cache
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\obj\Debug\net8.0\NumericDifferences.sourcelink.json
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\obj\Debug\net8.0\NumericDifferences.dll
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\obj\Debug\net8.0\refint\NumericDifferences.dll
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\obj\Debug\net8.0\NumericDifferences.pdb
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\obj\Debug\net8.0\NumericDifferences.genruntimeconfig.cache
+C:\Users\nzk77\Desktop\College\Fall 2026\CSCI 5448 - OOP\OOP-Graduate-Paper-Code-Repo\examples\numeric-differences\csharp\obj\Debug\net8.0\ref\NumericDifferences.dll
